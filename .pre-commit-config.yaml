@@ -5,7 +5,7 @@ repos:
       - id: pyupgrade
         args: ["--py39-plus"]
   - repo: https://github.com/psf/black
-    rev: 23.1.0
+    rev: 26.12.0
     hooks:
       - id: black
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -24,3 +24,4 @@ repos:
           - flake8-comprehensions
           - pep8-naming
           - flake8-black
+          - black==26.12.0

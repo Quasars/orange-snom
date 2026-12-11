@@ -20,7 +20,6 @@ from orangecontrib.spectroscopy.widgets.preprocessors.misc import (
 from orangecontrib.snom.widgets.owpreprocessimage import OWPreprocessImage
 from orangecontrib.snom.widgets.preprocessors.registry import preprocess_image_editors
 
-
 PREPROCESSORS = list(map(pack_editor, preprocess_image_editors.sorted()))
 
 
