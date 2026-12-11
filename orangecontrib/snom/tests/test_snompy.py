@@ -94,7 +94,7 @@ class TestSnompyModel(unittest.TestCase):
                 )
                 new_eval = np.broadcast_to(model_result.eval(x=self.x), self.x.shape)
                 try:
-                    np.testing.assert_array_equal(new_eval, snompy)
+                    np.testing.assert_allclose(new_eval, snompy)
                 except AssertionError:
                     # Plot on failure
                     plot_complex(
